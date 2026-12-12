@@ -1,2 +1,2 @@
-# first-repo
-Aprendiendo Git y GitHub con IA
+## Sobre mí
+Soy Óscar y estoy aprendiendo a crear proyectos con IA.
